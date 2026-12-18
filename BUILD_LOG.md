@@ -19,3 +19,11 @@
 - Fullsheet View: replaced placeholder with real GIF (portfolio_hero.gif, 720x405, 12fps, 4.5MB).
 - Fullsheet card: visual now 16:9 full-width (proj-card-visual--media), stack height 780px.
 - Current Play tile: now 'Building Archon AI - Multi-Agent System for SMEs / A team of agents for small businesses'.
+
+## 2026-12-18 — Security audit
+- Secrets: none in tree or git history. avatar_real.png has no metadata.
+- Fixed: self-XSS in console (escapeHtml); target=_blank now rel=noopener noreferrer.
+- Hardened contact.php: fixed From domain (set $from_domain!), same-origin check, size cap, type checks, rate limit, header-injection strip, errors hidden.
+- .htaccess: CSP, HSTS, COOP, Permissions-Policy; blocks .md/.log/.env/etc, PHP other than contact.php; custom 403.
+- Added .well-known/security.txt, robots.txt disallows; CSP verified locally (no violations).
+- Open: console shows vedantsh2005@gmail.com but mailto/contact.php use vedantshah@gmail.com (confirm which); Dingos font hotlinked from threejs.paris (CORS-blocked, third-party); set $from_domain; do not upload memory.md/BUILD_LOG.md (now blocked by .htaccess anyway).

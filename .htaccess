@@ -1,6 +1,8 @@
 # Hostinger (LiteSpeed/Apache) config
 DirectoryIndex index.html
-Options -Indexes
+Options -Indexes -MultiViews
+ServerSignature Off
+ErrorDocument 403 /404.html
 ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
@@ -9,9 +11,22 @@ RewriteEngine On
 RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
-# Block dotfiles / git
+# Block dotfiles / git (allow /.well-known)
 RewriteRule (^|/)\.(?!well-known) - [F]
 </IfModule>
+
+# Block non-public files (docs, logs, backups, configs, VCS)
+<FilesMatch "(?i)\.(md|log|bak|old|orig|sql|env|ini|sh|yml|yaml|json|lock|zip|git)$|^(memory|BUILD_LOG)">
+Require all denied
+</FilesMatch>
+
+# Only contact.php may run as PHP
+<FilesMatch "(?i)\.(php|phtml|phar|php[0-9])$">
+Require all denied
+</FilesMatch>
+<Files "contact.php">
+Require all granted
+</Files>
 
 <IfModule mod_deflate.c>
 AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/json
@@ -25,8 +40,8 @@ AddType image/svg+xml .svg
 <IfModule mod_expires.c>
 ExpiresActive On
 ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/gif "access plus 1 year"
 ExpiresByType image/svg+xml "access plus 1 year"
-ExpiresByType video/mp4 "access plus 1 year"
 ExpiresByType text/css "access plus 1 month"
 ExpiresByType application/javascript "access plus 1 month"
 ExpiresByType text/html "access plus 0 seconds"
@@ -36,5 +51,9 @@ ExpiresByType text/html "access plus 0 seconds"
 Header always set X-Content-Type-Options "nosniff"
 Header always set X-Frame-Options "SAMEORIGIN"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
-Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+Header always set Cross-Origin-Opener-Policy "same-origin"
+Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://threejs.paris; img-src 'self' data:; media-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+Header unset X-Powered-By
 </IfModule>

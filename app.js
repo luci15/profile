@@ -516,6 +516,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const consoleOutput = document.getElementById('consoleOutput');
     const presetBtns = document.querySelectorAll('.preset-btn, .preset-cmd');
 
+    function escapeHtml(str) {
+        return String(str).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
     function logToTerminal(text) {
         if (!consoleOutput) return;
 
@@ -531,7 +535,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (cleanCmd === '') return;
 
-        logToTerminal(`<span class="console-prompt">></span> ${cmd}`);
+        logToTerminal(`<span class="console-prompt">></span> ${escapeHtml(cmd)}`);
 
         switch (cleanCmd) {
             case 'help':
@@ -550,7 +554,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 consoleOutput.innerHTML = 'Terminal cleared. Type \'help\' for options.';
                 break;
             default:
-                logToTerminal(`Command not found: '${cleanCmd}'. Type 'help' for support.`);
+                logToTerminal(`Command not found: '${escapeHtml(cleanCmd)}'. Type 'help' for support.`);
         }
 
         consoleInput.value = '';
