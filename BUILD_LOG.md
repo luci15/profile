@@ -18,3 +18,4 @@
 - Freelance 'other websites' bullet now links vardanntech.com and atsolvochem.com (new tab).
 - Fullsheet View: replaced placeholder with real GIF (portfolio_hero.gif, 720x405, 12fps, 4.5MB).
 - Fullsheet card: visual now 16:9 full-width (proj-card-visual--media), stack height 780px.
+- Current Play tile: now 'Building Archon AI - Multi-Agent System for SMEs / A team of agents for small businesses'.
