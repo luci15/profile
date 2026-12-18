@@ -1,0 +1,18 @@
+# Build Log
+## 2026-12-18 — Hostinger-ready
+- Compressed images/hyundai_sedan.mp4 16.5MB -> 1.4MB (1280w, H.264 crf28, faststart).
+- Added .htaccess (HTTPS redirect, gzip, caching, security headers, 404, dotfile block).
+- Added 404.html, robots.txt, favicon.svg, OG/theme meta tags.
+- Contact form was non-functional: added contact.php + fetch handler in app.js, honeypot field.
+- Bumped app.js cache version to 1.8.0.
+- Package: profile-hostinger.zip (excludes .git).
+- Not done: actual Hostinger deploy (needs user's hPanel/FTP login); sitemap.xml (needs final domain).
+
+## 2026-12-18 — Content update
+- Removed MechFind and Enterprise Management Portal project cards + their images/video.
+- Added TechInfinity tab to Work Experience (draft copy, role/dates assumed — confirm).
+- Added projects: Fullsheet View (placeholder GIF images/fullsheet_view.gif — swap in real recording) and WhatsApp AI Bot (draft copy).
+- Project order: Fullsheet View, WhatsApp AI Bot, Duke Bank AI Engine. Cache version -> 1.9.0.
+- Avatar tile spacing: image->icons 10px, icons->Contact button 28px (styles.css, v1.9.2).
+- Freelance tab: added Fullsheet View, WhatsApp bot, MechFind and Enterprise Portal bullets; date changed to 2019 - Present.
+- Freelance 'other websites' bullet now links vardanntech.com and atsolvochem.com (new tab).

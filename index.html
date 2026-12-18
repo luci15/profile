@@ -8,12 +8,18 @@
     <meta name="description"
         content="Portfolio of Vedant Shah, a creative design engineer specialized in building tactile, playful, and high-performance web experiences.">
     <!-- Google Fonts -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="theme-color" content="#0b0b0b">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vedant Shah | Design Engineer & Developer">
+    <meta property="og:description" content="Portfolio of Vedant Shah, a creative design engineer building tactile, playful, high-performance web experiences.">
+    <meta property="og:image" content="images/avatar_real.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Caveat:wght@400;700&family=Share+Tech+Mono&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=1.8.0">
+    <link rel="stylesheet" href="styles.css?v=1.9.4">
 </head>
 
 <body>
@@ -710,13 +716,31 @@
 
             <div class="exp-container">
                 <div class="exp-sidebar">
-                    <button class="exp-tab-btn active" data-exp="exp-commutree">Commutree</button>
+                    <button class="exp-tab-btn active" data-exp="exp-techinfinity">TechInfinity</button>
+                    <button class="exp-tab-btn" data-exp="exp-commutree">Commutree</button>
                     <button class="exp-tab-btn" data-exp="exp-freelance">Freelance Dev</button>
                 </div>
 
                 <div class="exp-content-panel">
                     <!-- Commutree Pvt Ltd -->
-                    <div class="exp-panel active" id="exp-commutree">
+                    <!-- TechInfinity -->
+                    <div class="exp-panel active" id="exp-techinfinity">
+                        <div class="exp-header">
+                            <h4 class="exp-role">AI &amp; Full-Stack Developer <span class="exp-company">@ TechInfinity</span></h4>
+                            <span class="exp-date">2025 - Present</span>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li>Build AI-driven products for clients, including a WhatsApp assistant bot that automates
+                                customer support, bookings and order queries.</li>
+                            <li>Developed Fullsheet View, a full-screen data viewer that makes large spreadsheets fast
+                                to search, filter and present.</li>
+                            <li>Ship production web apps end to end: UI, APIs, deployment on Hostinger and Vercel, and
+                                SEO/performance tuning.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Commutree Pvt Ltd -->
+                    <div class="exp-panel" id="exp-commutree">
                         <div class="exp-header">
                             <h4 class="exp-role">Agentic AI Intern <span class="exp-company">@ Remote</span></h4>
                             <span class="exp-date">2025 - Present</span>
@@ -735,12 +759,20 @@
                     <div class="exp-panel" id="exp-freelance">
                         <div class="exp-header">
                             <h4 class="exp-role">Independent Consultant <span class="exp-company">@ Remote</span></h4>
-                            <span class="exp-date">2019 - 2021</span>
+                            <span class="exp-date">2019 - Present</span>
                         </div>
                         <ul class="exp-bullets">
                             <li>Delivered 20+ custom full-stack solutions for web startups using Next.js, Node.js, and
                                 CSS variables.</li>
                             <li>Created custom mini-games and interactive assets for digital marketing campaigns.</li>
+                            <li>Built Fullsheet View, a full-screen spreadsheet viewer with frozen headers, instant
+                                search, filters and sorting for reading large datasets.</li>
+                            <li>Developed a WhatsApp AI bot that automates customer support, bookings and order
+                                queries with intent routing and human hand-off.</li>
+                            <li>Designed and developed client websites, live at
+                                <a href="https://vardanntech.com" target="_blank" rel="noopener noreferrer">vardanntech.com</a>
+                                and
+                                <a href="https://atsolvochem.com" target="_blank" rel="noopener noreferrer">atsolvochem.com</a>.</li>
                             <li>Optimized legacy sites for SEO best practices, page loading times, and mobile usability.
                             </li>
                         </ul>
@@ -759,41 +791,50 @@
             <div class="proj-stack-wrapper">
                 <div class="proj-stack-container" id="projStackContainer">
 
-                    <!-- Card 1: MechFind -->
+                    <!-- Card 01: Fullsheet View -->
                     <div class="proj-stack-card active" data-index="0">
                         <div class="proj-card-visual">
-                            <video autoplay loop muted playsinline poster="images/mechfind_hero.png"
-                                class="proj-card-video">
-                                <source src="images/hyundai_sedan.mp4" type="video/mp4">
-                            </video>
+                            <img src="images/fullsheet_view.gif" alt="Fullsheet View demo" class="proj-card-img-fit">
                         </div>
                         <div class="proj-card-content">
-                            <p class="proj-card-quote">"MechFind is a comprehensive digital ecosystem that connects
-                                vehicle owners with certified local mechanics using real-time geolocation mapping. Built
-                                with a responsive React frontend, it features a native AI assistant for immediate
-                                diagnosis, interactive slot scheduling, status notifications, and customized management
-                                consoles for shop owners."</p>
+                            <p class="proj-card-quote">"Fullsheet View is a distraction-free, full-screen spreadsheet viewer built for reading large datasets at a glance. It renders wide tables edge to edge with frozen headers, instant search and filter, column sorting, and keyboard navigation, so teams can review, scan and present data without the clutter of a full editor."</p>
                             <div class="proj-card-meta">
                                 <div class="proj-meta-left">
                                     <div class="proj-num">01</div>
                                     <div>
-                                        <h3 class="proj-title">MechFind</h3>
-                                        <div class="proj-tags-list">React • Node.js • Leaflet • AI</div>
+                                        <h3 class="proj-title">Fullsheet View</h3>
+                                        <div class="proj-tags-list">JavaScript • HTML5 • CSS • Data Grid</div>
                                     </div>
                                 </div>
-                                <div class="proj-meta-right">
-                                    <a href="https://github.com/luci15/mechanic-platform" target="_blank"
-                                        class="btn btn-sm btn-secondary">GitHub</a>
-                                    <a href="https://mechanic-platform-gamma.vercel.app/" target="_blank"
-                                        class="btn btn-sm btn-primary">Live
-                                        Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 02: WhatsApp AI Bot -->
+                    <div class="proj-stack-card stack-1" data-index="1">
+                        <div class="proj-card-visual">
+                            <pre class="proj-card-terminal">$ node whatsapp-bot.js
+<span style="color:#4ade80">▶ WhatsApp Business API: CONNECTED</span>
+<span style="color:#38bdf8">▶ Intent Router + LLM Fallback: ONLINE</span>
+<span style="color:#facc15">▶ Session Memory: ACTIVE</span>
+<span class="proj-terminal-cursor">█</span></pre>
+                        </div>
+                        <div class="proj-card-content">
+                            <p class="proj-card-quote">"An AI-powered WhatsApp assistant that answers customer queries around the clock. It understands intent, keeps conversation context, handles FAQs, bookings and order status through an LLM-backed flow, and hands off to a human agent when needed, all inside the chat app customers already use."</p>
+                            <div class="proj-card-meta">
+                                <div class="proj-meta-left">
+                                    <div class="proj-num">02</div>
+                                    <div>
+                                        <h3 class="proj-title">WhatsApp AI Bot</h3>
+                                        <div class="proj-tags-list">Node.js • WhatsApp Business API • LLM • Webhooks</div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     <!-- Card 2: Duke Bank AI Chatbot Engine -->
-                    <div class="proj-stack-card stack-1" data-index="1">
+                    <div class="proj-stack-card stack-2" data-index="2">
                         <div class="proj-card-visual proj-card-img--terminal">
                             <pre class="proj-card-terminal">$ node server.js --banking-engine
 <span style="color:#4ade80">▶ Tier 1 Local NLP Router: ONLINE (&lt;5ms)</span>
@@ -809,7 +850,7 @@
                                 reranking, and an active background simulation daemon."</p>
                             <div class="proj-card-meta">
                                 <div class="proj-meta-left">
-                                    <div class="proj-num">02</div>
+                                    <div class="proj-num">03</div>
                                     <div>
                                         <h3 class="proj-title"> Duke Bank AI Engine</h3>
                                         <div class="proj-tags-list">Node.js • Express • SQLite • Gemini AI • NLP</div>
@@ -817,34 +858,6 @@
                                 </div>
                                 <div class="proj-meta-right">
                                     <a href="https://github.com/luci15/banking-bot" target="_blank"
-                                        class="btn btn-sm btn-secondary">GitHub</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 3: Enterprise Management Portal -->
-                    <div class="proj-stack-card stack-2" data-index="2">
-                        <div class="proj-card-visual">
-                            <img src="images/enterprise_portal_hero.png" alt="Enterprise Management Portal System UI"
-                                class="proj-card-img-fit">
-                        </div>
-                        <div class="proj-card-content">
-                            <p class="proj-card-quote">"A comprehensive Enterprise Managemnet Portal engineered for
-                                streamlined organization management. Integrates leave application processing, real-time
-                                attendance tracking, expense reimbursement claims, IT helpdesk ticketing, multi-level
-                                approval workflows, and centralized HR controls into a unified dashboard."</p>
-                            <div class="proj-card-meta">
-                                <div class="proj-meta-left">
-                                    <div class="proj-num">03</div>
-                                    <div>
-                                        <h3 class="proj-title">Enterprise Management Portal</h3>
-                                        <div class="proj-tags-list">React • Node.js • Express • MongoDB • SaasS
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="proj-meta-right">
-                                    <a href="https://github.com/luci15/enterprise-management-portal" target="_blank"
                                         class="btn btn-sm btn-secondary">GitHub</a>
                                 </div>
                             </div>
@@ -899,7 +912,8 @@
             <h3 class="contact-title">Initiate Connection</h3>
             <p class="contact-subtitle">Submit a request. All packets are encrypted.</p>
 
-            <form class="contact-form" id="contactForm">
+            <form class="contact-form" id="contactForm" action="contact.php" method="post">
+                <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
                 <div class="form-row">
                     <div class="form-group">
                         <label for="formName">Subject / Identity</label>
@@ -931,7 +945,7 @@
     </footer>
 
     <!-- App Script -->
-    <script src="app.js?v=1.7.0"></script>
+    <script src="app.js?v=1.9.4"></script>
 </body>
 
 </html>

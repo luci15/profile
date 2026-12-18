@@ -1004,3 +1004,33 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
+
+// Contact form -> contact.php (Hostinger PHP)
+(function () {
+    const form = document.getElementById('contactForm');
+    if (!form) return;
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const btn = form.querySelector('button[type="submit"] span');
+        const label = btn.textContent;
+        btn.textContent = 'Sending...';
+        try {
+            const res = await fetch('contact.php', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    name: form.formName.value,
+                    email: form.formEmail.value,
+                    message: form.formMsg.value,
+                    website: form.website.value
+                })
+            });
+            if (!res.ok) throw new Error();
+            form.reset();
+            btn.textContent = 'Sent!';
+        } catch (err) {
+            btn.textContent = 'Failed - email me directly';
+        }
+        setTimeout(() => (btn.textContent = label), 3000);
+    });
+})();

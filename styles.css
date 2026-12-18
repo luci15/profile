@@ -581,7 +581,7 @@ a {
    Avatar & Keycaps Social Tile
    ========================================================================== */
 .tile-avatar {
-    justify-content: space-between;
+    justify-content: flex-start;
     min-height: 400px;
 }
 
@@ -590,7 +590,7 @@ a {
     aspect-ratio: 1;
     border-radius: 16px;
     overflow: hidden;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     border: 1px solid var(--border-color);
 }
 
@@ -614,7 +614,12 @@ a {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 8px;
-    margin-top: auto;
+    margin-top: 0;
+}
+
+/* Larger fixed gap between icons and Contact button */
+.tile-avatar > .keycap-btn {
+    margin-top: 28px;
 }
 
 /* Keyboard Keycap look-alike */
@@ -1662,13 +1667,13 @@ a {
     .avatar-wrapper {
         width: 140px !important;
         height: 140px !important;
-        margin: 0 auto 16px auto !important;
+        margin: 0 auto 8px auto !important;
     }
     
     .keycaps-grid {
         width: 100% !important;
         max-width: 240px !important;
-        margin: 0 auto 16px auto !important;
+        margin: 0 auto 28px auto !important;
         gap: 8px !important;
     }
     
