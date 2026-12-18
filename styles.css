@@ -173,9 +173,9 @@ a {
 }
 
 .header-container {
-    max-width: 1200px;
+    max-width: 1500px;
     margin: 0 auto;
-    padding: 0 24px;
+    padding: 0 16px;
     height: 70px;
     display: flex;
     align-items: center;
@@ -335,9 +335,9 @@ a {
    Bento Grid Layout
    ========================================================================== */
 .bento-container {
-    max-width: 1200px;
+    max-width: 1500px;
     margin: 40px auto;
-    padding: 0 24px;
+    padding: 0 16px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     grid-auto-flow: dense;
@@ -1543,9 +1543,9 @@ a {
 }
 
 .footer-container {
-    max-width: 1200px;
+    max-width: 1500px;
     margin: 0 auto;
-    padding: 0 24px;
+    padding: 0 16px;
     display: flex;
     align-items: center;
     justify-content: space-between;
