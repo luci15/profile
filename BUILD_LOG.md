@@ -28,3 +28,4 @@
 - Added .well-known/security.txt, robots.txt disallows; CSP verified locally (no violations).
 - Open: console shows vedantsh2005@gmail.com but mailto/contact.php use vedantshah@gmail.com (confirm which); Dingos font hotlinked from threejs.paris (CORS-blocked, third-party); set $from_domain; do not upload memory.md/BUILD_LOG.md (now blocked by .htaccess anyway).
 - Contact email unified to vedantsh2005@gmail.com (index.html, contact.php, security.txt, console).
+- Fullsheet card now plays images/fullsheet_view.mp4 (1280x720, upscaled+denoised from source GIF, 3.3MB) with poster + GIF fallback. Raw footage (walkthrough >480s) not on PC, so true re-render from source was not possible. Trimmed 3 glitchy start frames.

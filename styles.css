@@ -2727,7 +2727,8 @@ a {
     aspect-ratio: 16 / 9;
     max-height: 450px;
 }
-.proj-card-visual--media img {
+.proj-card-visual--media img,
+.proj-card-visual--media video {
     width: 100%;
     height: 100%;
     object-fit: cover;
