@@ -16,3 +16,4 @@
 - Avatar tile spacing: image->icons 10px, icons->Contact button 28px (styles.css, v1.9.2).
 - Freelance tab: added Fullsheet View, WhatsApp bot, MechFind and Enterprise Portal bullets; date changed to 2019 - Present.
 - Freelance 'other websites' bullet now links vardanntech.com and atsolvochem.com (new tab).
+- Fullsheet View: replaced placeholder with real GIF (portfolio_hero.gif, 720x405, 12fps, 4.5MB).
