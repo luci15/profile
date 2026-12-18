@@ -5,7 +5,7 @@ header('Content-Type: application/json');
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
 
-$to          = 'vedantshah@gmail.com';
+$to          = 'vedantsh2005@gmail.com';
 $from_domain = 'yourdomain.com'; // <- CHANGE to your Hostinger domain (fixed value, not taken from the request)
 $from        = 'no-reply@' . $from_domain;
 

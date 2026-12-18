@@ -27,3 +27,4 @@
 - .htaccess: CSP, HSTS, COOP, Permissions-Policy; blocks .md/.log/.env/etc, PHP other than contact.php; custom 403.
 - Added .well-known/security.txt, robots.txt disallows; CSP verified locally (no violations).
 - Open: console shows vedantsh2005@gmail.com but mailto/contact.php use vedantshah@gmail.com (confirm which); Dingos font hotlinked from threejs.paris (CORS-blocked, third-party); set $from_domain; do not upload memory.md/BUILD_LOG.md (now blocked by .htaccess anyway).
+- Contact email unified to vedantsh2005@gmail.com (index.html, contact.php, security.txt, console).
