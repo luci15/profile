@@ -29,3 +29,8 @@
 - Open: console shows vedantsh2005@gmail.com but mailto/contact.php use vedantshah@gmail.com (confirm which); Dingos font hotlinked from threejs.paris (CORS-blocked, third-party); set $from_domain; do not upload memory.md/BUILD_LOG.md (now blocked by .htaccess anyway).
 - Contact email unified to vedantsh2005@gmail.com (index.html, contact.php, security.txt, console).
 - Fullsheet card now plays images/fullsheet_view.mp4 (1280x720, upscaled+denoised from source GIF, 3.3MB) with poster + GIF fallback. Raw footage (walkthrough >480s) not on PC, so true re-render from source was not possible. Trimmed 3 glitchy start frames.
+
+- Freelance tab: title "Freelance Full-Stack Developer @ Remote", dates 2023 - Present, "20+" changed to "10+" solutions.
+
+- StockBot cover (2026-12-20): card 02 (WhatsApp bot) visual replaced by images/stockbot_hero.mp4 (1280x720, 0.78 MB, H.264 crf17, 30fps), re-rendered from the raw 1600px chat/portal recordings (not upscaled from the GIF); phone footage rounded to fix square corners poking past the bezel. Poster images/stockbot_hero_poster.jpg; original GIF kept as fallback. Card text still generic WhatsApp-bot copy.
+- StockBot copy (2026-12-20): card 02 retitled "StockBot" with new description/tags from the explainer build log; TechInfinity and Freelance bullets reworded to match.
